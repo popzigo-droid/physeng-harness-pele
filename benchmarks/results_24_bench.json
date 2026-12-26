@@ -1,0 +1,557 @@
+{
+  "total_problems": 24,
+  "clean_suite": {
+    "passed": 24,
+    "total": 24,
+    "accuracy_pct": 100.0
+  },
+  "adversarial_suite": {
+    "before_naive_correct": 0,
+    "before_naive_accuracy_pct": 0.0,
+    "before_naive_errors_caught": 0,
+    "after_harness_errors_caught": 24,
+    "after_harness_catch_rate_pct": 100.0,
+    "after_harness_recovered_correct": 24,
+    "after_harness_accuracy_pct": 100.0
+  },
+  "unrecoverable_rejection_suite": {
+    "rejected": 4,
+    "total": 4,
+    "rejection_rate_pct": 100.0
+  },
+  "clean_details": [
+    {
+      "id": "SM01",
+      "domain": "solid_mechanics",
+      "passed": true,
+      "ground_truth": 7.999999999999998,
+      "harness_value": 7.999999999999998,
+      "unit": "mm",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 3
+    },
+    {
+      "id": "SM02",
+      "domain": "solid_mechanics",
+      "passed": true,
+      "ground_truth": 35.15624999999999,
+      "harness_value": 35.15624999999999,
+      "unit": "MPa",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 2
+    },
+    {
+      "id": "SM03",
+      "domain": "solid_mechanics",
+      "passed": true,
+      "ground_truth": 2.100996064007516,
+      "harness_value": 2.100996064007516,
+      "unit": "deg",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 2
+    },
+    {
+      "id": "TH01",
+      "domain": "thermodynamics",
+      "passed": true,
+      "ground_truth": 0.6585351886846476,
+      "harness_value": 0.6585351886846476,
+      "unit": "1",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 1
+    },
+    {
+      "id": "TH02",
+      "domain": "thermodynamics",
+      "passed": true,
+      "ground_truth": 6.9157755858453145,
+      "harness_value": 6.9157755858453145,
+      "unit": "kJ",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 1
+    },
+    {
+      "id": "TH03",
+      "domain": "thermodynamics",
+      "passed": true,
+      "ground_truth": 0.3676887006897269,
+      "harness_value": 0.3676887006897268,
+      "unit": "1",
+      "rel_err": 3.0194646246744884e-16,
+      "confidence": 1.0,
+      "pi_groups": 3
+    },
+    {
+      "id": "FL01",
+      "domain": "fluid_dynamics",
+      "passed": true,
+      "ground_truth": 4.248817554074702,
+      "harness_value": 4.248817554074702,
+      "unit": "m",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 3
+    },
+    {
+      "id": "FL02",
+      "domain": "fluid_dynamics",
+      "passed": true,
+      "ground_truth": 26.435323399999998,
+      "harness_value": 26.435323399999998,
+      "unit": "kPa",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 2
+    },
+    {
+      "id": "FL03",
+      "domain": "fluid_dynamics",
+      "passed": true,
+      "ground_truth": 747.005988023952,
+      "harness_value": 747.005988023952,
+      "unit": "1",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 1
+    },
+    {
+      "id": "HT01",
+      "domain": "heat_transfer",
+      "passed": true,
+      "ground_truth": 797.1656333038087,
+      "harness_value": 797.1656333038087,
+      "unit": "W/m^2",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 2
+    },
+    {
+      "id": "HT02",
+      "domain": "heat_transfer",
+      "passed": true,
+      "ground_truth": 5.46,
+      "harness_value": 5.46,
+      "unit": "kW",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 1
+    },
+    {
+      "id": "HT03",
+      "domain": "heat_transfer",
+      "passed": true,
+      "ground_truth": 0.0024390243902439024,
+      "harness_value": 0.0024390243902439024,
+      "unit": "1",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 1
+    },
+    {
+      "id": "EM01",
+      "domain": "electromagnetism",
+      "passed": true,
+      "ground_truth": 318.30988618379064,
+      "harness_value": 318.30988618379064,
+      "unit": "Hz",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 0
+    },
+    {
+      "id": "EM02",
+      "domain": "electromagnetism",
+      "passed": true,
+      "ground_truth": 10.120123700216327,
+      "harness_value": 10.120123700216327,
+      "unit": "mJ",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 1
+    },
+    {
+      "id": "EM03",
+      "domain": "electromagnetism",
+      "passed": true,
+      "ground_truth": 0.5026548245743669,
+      "harness_value": 0.5026548245743669,
+      "unit": "mH",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 2
+    },
+    {
+      "id": "CT01",
+      "domain": "control_theory",
+      "passed": true,
+      "ground_truth": 25.38267219801087,
+      "harness_value": 25.38267219801087,
+      "unit": "%",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 1
+    },
+    {
+      "id": "CT02",
+      "domain": "control_theory",
+      "passed": true,
+      "ground_truth": 60.0,
+      "harness_value": 60.0,
+      "unit": "1",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 3
+    },
+    {
+      "id": "CT03",
+      "domain": "control_theory",
+      "passed": true,
+      "ground_truth": 0.1,
+      "harness_value": 0.1,
+      "unit": "1",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 2
+    },
+    {
+      "id": "OM01",
+      "domain": "orbital_mechanics",
+      "passed": true,
+      "ground_truth": 7.672598648385013,
+      "harness_value": 7.672598648385013,
+      "unit": "km/s",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 1
+    },
+    {
+      "id": "OM02",
+      "domain": "orbital_mechanics",
+      "passed": true,
+      "ground_truth": 2.3994678584839435,
+      "harness_value": 2.399467858483943,
+      "unit": "km/s",
+      "rel_err": 1.850782073532969e-16,
+      "confidence": 1.0,
+      "pi_groups": 1
+    },
+    {
+      "id": "OM03",
+      "domain": "classical_mechanics",
+      "passed": true,
+      "ground_truth": 19.364916731037084,
+      "harness_value": 19.364916731037084,
+      "unit": "rad/s",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 0
+    },
+    {
+      "id": "MT01",
+      "domain": "materials",
+      "passed": true,
+      "ground_truth": 180.0,
+      "harness_value": 180.0,
+      "unit": "MPa",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 1
+    },
+    {
+      "id": "MT02",
+      "domain": "materials",
+      "passed": true,
+      "ground_truth": 247.9919353527449,
+      "harness_value": 247.9919353527449,
+      "unit": "MPa",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 2
+    },
+    {
+      "id": "MT03",
+      "domain": "fracture_mechanics",
+      "passed": true,
+      "ground_truth": 18.832770487097044,
+      "harness_value": 18.832770487097044,
+      "unit": "MPa*m^(1/2)",
+      "rel_err": 0.0,
+      "confidence": 1.0,
+      "pi_groups": 1
+    }
+  ],
+  "adversarial_details": [
+    {
+      "id": "SM01",
+      "bug_injected": "dimensional_error",
+      "caught": true,
+      "categories_caught": [
+        "dimensional_error"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "SM02",
+      "bug_injected": "dimensional_error",
+      "caught": true,
+      "categories_caught": [
+        "bounds_violation",
+        "dimensional_error"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "SM03",
+      "bug_injected": "dual_path_disagreement",
+      "caught": true,
+      "categories_caught": [
+        "dual_path_disagreement"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "TH01",
+      "bug_injected": "carnot_violation",
+      "caught": true,
+      "categories_caught": [
+        "carnot_violation"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "TH02",
+      "bug_injected": "dimensional_error",
+      "caught": true,
+      "categories_caught": [
+        "dimensional_error"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "TH03",
+      "bug_injected": "bounds_violation",
+      "caught": true,
+      "categories_caught": [
+        "bounds_violation"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 3.0194646246744884e-16
+    },
+    {
+      "id": "FL01",
+      "bug_injected": "dimensional_error",
+      "caught": true,
+      "categories_caught": [
+        "bounds_violation",
+        "dimensional_error"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "FL02",
+      "bug_injected": "bounds_violation",
+      "caught": true,
+      "categories_caught": [
+        "bounds_violation"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "FL03",
+      "bug_injected": "regime_mismatch",
+      "caught": true,
+      "categories_caught": [
+        "regime_mismatch"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "HT01",
+      "bug_injected": "dimensional_error",
+      "caught": true,
+      "categories_caught": [
+        "dimensional_error"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "HT02",
+      "bug_injected": "dual_path_disagreement",
+      "caught": true,
+      "categories_caught": [
+        "dual_path_disagreement"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "HT03",
+      "bug_injected": "regime_mismatch",
+      "caught": true,
+      "categories_caught": [
+        "regime_mismatch"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "EM01",
+      "bug_injected": "dual_path_disagreement",
+      "caught": true,
+      "categories_caught": [
+        "dual_path_disagreement"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "EM02",
+      "bug_injected": "security_ast_blocked",
+      "caught": true,
+      "categories_caught": [
+        "security_ast_blocked"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "EM03",
+      "bug_injected": "dimensional_error",
+      "caught": true,
+      "categories_caught": [
+        "dimensional_error"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "CT01",
+      "bug_injected": "bounds_violation",
+      "caught": true,
+      "categories_caught": [
+        "bounds_violation"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "CT02",
+      "bug_injected": "dual_path_disagreement",
+      "caught": true,
+      "categories_caught": [
+        "dual_path_disagreement"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "CT03",
+      "bug_injected": "bounds_violation",
+      "caught": true,
+      "categories_caught": [
+        "bounds_violation"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "OM01",
+      "bug_injected": "dimensional_error",
+      "caught": true,
+      "categories_caught": [
+        "bounds_violation",
+        "dimensional_error"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "OM02",
+      "bug_injected": "bounds_violation",
+      "caught": true,
+      "categories_caught": [
+        "bounds_violation"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 1.850782073532969e-16
+    },
+    {
+      "id": "OM03",
+      "bug_injected": "dual_path_disagreement",
+      "caught": true,
+      "categories_caught": [
+        "dual_path_disagreement"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "MT01",
+      "bug_injected": "dimensional_error",
+      "caught": true,
+      "categories_caught": [
+        "dimensional_error"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "MT02",
+      "bug_injected": "dual_path_disagreement",
+      "caught": true,
+      "categories_caught": [
+        "dual_path_disagreement"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    },
+    {
+      "id": "MT03",
+      "bug_injected": "dimensional_error",
+      "caught": true,
+      "categories_caught": [
+        "dimensional_error"
+      ],
+      "attempts_used": 2,
+      "recovered_correct": true,
+      "rel_err": 0.0
+    }
+  ]
+}
