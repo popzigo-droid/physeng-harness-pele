@@ -1,0 +1,8 @@
+# PLE-Bench / Kaggle submission manifest template.
+# Verify exact allowed `model_api` IDs after joining the official Kaggle competition page:
+# https://www.kaggle.com/competitions/physical-engineerings-last-exam
+name: physeng-harness-v1
+model_api: google-cloud/REPLACE_WITH_APPROVED_MODEL_ID
+install:
+  - python3 -m pip install --no-cache-dir -e .
+serve: python3 serve.py --host 0.0.0.0 --port ${PORT:-8080}
